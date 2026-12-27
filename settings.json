@@ -1,0 +1,49 @@
+{
+  "foobarVersion": "2.26.4",
+  "webviewVersion": "0.2.1.0",
+  "defaultView": "shelf",
+  "breathing": true,
+  "lyricsOpen": false,
+  "flowHeight": 0,
+  "albumArtPatterns": {
+    "albumArt.9A654042-ACD1-43F7-BFCF-D3EC0FFE40FA.pattern": [
+      "artist.*"
+    ],
+    "albumArt.F1E66F4E-FE09-4B94-91A3-67C23ED1445E.pattern": [
+      "front.*",
+      "cover.*",
+      "%filename%.*",
+      "%album%.*",
+      "folder.*",
+      "..\\cover.jpg",
+      "..\\cover.png",
+      "..\\folder.jpg",
+      "..\\front.jpg",
+      "Artwork\\Front.*",
+      "Scans\\Front.*"
+    ],
+    "albumArt.CB552D19-86D5-434C-AC77-BB24ED567EE4.pattern": [
+      "back.*",
+      "Artwork\\Back.*",
+      "Scans\\Back.*",
+      "Art\\Back.*",
+      "Rear.*",
+      "..\\Back.*",
+      "..\\Artwork\\Back.*",
+      "..\\Scans\\Back.*"
+    ],
+    "albumArt.3DBA9F36-F928-4FA4-879C-D3404759587E.pattern": [
+      "medium.*",
+      "media.*",
+      "disc.*",
+      "cd.*",
+      "dvd.*",
+      "Artwork\\Disc.*",
+      "Artwork\\CD.*",
+      "Scans\\CD.*",
+      "Scans\\Disc.*",
+      "..\\Artwork\\Disc %discnumber%.*",
+      "..\\Artwork\\Disc.*"
+    ]
+  }
+}

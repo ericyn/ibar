@@ -1,0 +1,14 @@
+# Only theme source and documentation are versioned.
+*
+!/.gitignore
+!/README.md
+!/Install.ps1
+!/settings.json
+!/player.html
+!/player-controls.js
+!/noart.svg
+!/LibraryWatch.cs
+!/layout.json
+!/microsoft-fluent-3.3.0.js
+!/Fluent-LICENSE.txt
+!/Test.ps1
