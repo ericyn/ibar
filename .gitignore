@@ -1,4 +1,4 @@
-# Only theme source and documentation are versioned.
+# Track only theme source, documentation and the four README screenshots.
 *
 !/.gitignore
 !/README.md
@@ -12,3 +12,7 @@
 !/microsoft-fluent-3.3.0.js
 !/Fluent-LICENSE.txt
 !/Test.ps1
+!/ibar-player.png
+!/ibar-shelf.png
+!/ibar-viewer.png
+!/ibar-lyrics.png

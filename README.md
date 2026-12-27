@@ -2,6 +2,21 @@
 
 A compact, dark music player for foobar2000 on Windows. Browse a shelf of albums while the current track keeps playing, inspect a sleeve in 3D, or follow synced lyrics beside the track list.
 
+[![ibar in 4K with ROSALÍA’s LUX in Cover Flow, the track list and synced lyrics](ibar-player.png)](https://raw.githubusercontent.com/ericyn/ibar/main/ibar-player.png)
+
+[Install ibar](#set-up-another-pc) · [Player controls](#using-the-player) · [Open the 4K screenshot](https://raw.githubusercontent.com/ericyn/ibar/main/ibar-player.png)
+
+## Cover Flow
+
+Browse with the wheel, slider or arrow keys while the current song keeps playing. Click a sleeve to see its tracks or double-click to play the album.
+
+[![Cover Flow with Tame Impala’s Currents centered above the navigation rail](ibar-shelf.png)](https://raw.githubusercontent.com/ericyn/ibar/main/ibar-shelf.png)
+
+| 3D album viewer | Synced lyrics |
+| --- | --- |
+| [![Miles Davis’s Kind of Blue tilted above the cover, disc and booklet thumbnails](ibar-viewer.png)](https://raw.githubusercontent.com/ericyn/ibar/main/ibar-viewer.png) | [![Expanded lyrics for Reliquia with the active line in white on a background drawn from the album colors](ibar-lyrics.png)](https://raw.githubusercontent.com/ericyn/ibar/main/ibar-lyrics.png) |
+| Right-click a cover to inspect the sleeve. Drag to turn it or browse the scans below. | Open Lyrics and press **L** to expand. Click a line to jump to that part of the song. |
+
 ## Set up another PC
 
 1. Install [foobar2000 for Windows](https://www.foobar2000.org/download) x64 with the Default User Interface. Install [WebView](https://www.foobar2000.org/components/view/foo_uie_webview) from Preferences → Components, then restart foobar2000. The source setup used foobar2000 2.26.4 and WebView 0.2.1.0.
